@@ -1,0 +1,119 @@
+{
+  "_id": 1,
+  "viagem": {
+    "id_viagem": 1,
+    "origem": "São Paulo/SP",
+    "destino": "Rio de Janeiro/RJ",
+    "data_inicio": "2026-01-10T08:00:00",
+    "data_fim": "2026-01-10T18:30:00",
+    "quilometragem_prevista": 450,
+    "quilometragem_real": 472,
+    "percentual_desvio": 4.89,
+    "status": "FINALIZADA",
+    "nivel_risco": "MEDIO"
+  },
+
+  "cliente": {
+    "id_cliente": 1,
+    "nome_fantasia": "Mercado Brasil",
+    "razao_social": "Mercado Brasil Logistica LTDA",
+    "cnpj": "12.345.678/0001-99",
+    "telefone": "(11) 4000-1000",
+    "email": "contato@mercadobrasil.com.br"
+  },
+
+  "motorista": {
+    "id_motorista": 1,
+    "nome": "Carlos Oliveira",
+    "cpf": "123.456.789-00",
+    "cnh": "987654321",
+    "categoria_cnh": "E",
+    "telefone": "(11) 99999-1111"
+  },
+
+  "veiculo": {
+    "id_veiculo": 1,
+    "placa": "ABC1D23",
+    "marca": "Volvo",
+    "modelo": "FH 540",
+    "ano_fabricacao": 2024,
+    "capacidade_carga_kg": 30000
+  },
+
+  "satelites_utilizados": [
+    {
+      "id_satelite": 1,
+      "nome": "Starlink-01",
+      "operadora": "SpaceX",
+      "tipo_orbita": "LEO",
+      "altitude_km": 550
+    },
+    {
+      "id_satelite": 2,
+      "nome": "GeoTrack-02",
+      "operadora": "OrbitalSat",
+      "tipo_orbita": "GEO",
+      "altitude_km": 35786
+    }
+  ],
+
+  "checkpoints": [
+    {
+      "id_checkpoint": 1,
+      "data_registro": "2026-01-10T09:00:00",
+      "latitude": -23.550520,
+      "longitude": -46.633308,
+      "velocidade_kmh": 75,
+      "satelite": "Starlink-01"
+    },
+    {
+      "id_checkpoint": 2,
+      "data_registro": "2026-01-10T11:00:00",
+      "latitude": -22.903500,
+      "longitude": -43.209600,
+      "velocidade_kmh": 118,
+      "satelite": "Starlink-01"
+    },
+    {
+      "id_checkpoint": 3,
+      "data_registro": "2026-01-10T15:00:00",
+      "latitude": -22.750000,
+      "longitude": -43.450000,
+      "velocidade_kmh": 96,
+      "satelite": "GeoTrack-02"
+    }
+  ],
+
+  "alertas": [
+    {
+      "id_alerta": 1,
+      "tipo_alerta": "EXCESSO_VELOCIDADE",
+      "descricao": "Velocidade acima de 110 km/h detectada",
+      "nivel_criticidade": "CRITICO",
+      "status": "ABERTO",
+      "data_alerta": "2026-01-10T11:00:00"
+    },
+    {
+      "id_alerta": 2,
+      "tipo_alerta": "DESVIO_ROTA",
+      "descricao": "Veiculo apresentou desvio de rota superior ao limite previsto",
+      "nivel_criticidade": "MEDIO",
+      "status": "RESOLVIDO",
+      "data_alerta": "2026-01-10T14:30:00"
+    }
+  ],
+
+  "estatisticas_monitoramento": {
+    "quantidade_checkpoints": 3,
+    "quantidade_alertas": 2,
+    "velocidade_media_kmh": 96.33,
+    "velocidade_maxima_kmh": 118,
+    "tempo_total_viagem_horas": 10.5
+  },
+
+  "auditoria": {
+    "usuario_responsavel": "admin",
+    "data_criacao": "2026-01-10T08:00:00",
+    "ultima_atualizacao": "2026-01-10T18:30:00"
+  }
+}
